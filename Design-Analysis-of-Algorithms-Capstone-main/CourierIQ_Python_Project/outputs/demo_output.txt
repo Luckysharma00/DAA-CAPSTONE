@@ -1,0 +1,44 @@
+
+==================================================================
+ COURIERIQ — INTELLIGENT COURIER PLANNING REPORT
+==================================================================
+
+Vehicle capacity: 25.0 kg
+
+[1] PRIORITIZED PARCELS (deadline asc, priority desc)
+  PKG-106 | B              |   2.0 kg | priority  7 | due 10:00
+  PKG-103 | C              |   3.0 kg | priority  8 | due 11:00
+  PKG-101 | A              |   4.0 kg | priority 10 | due 12:00
+  PKG-105 | E              |   5.0 kg | priority  9 | due 13:00
+  PKG-107 | F              |   6.0 kg | priority 12 | due 14:00
+  PKG-102 | B              |   7.0 kg | priority 15 | due 15:00
+  PKG-108 | C              |   4.5 kg | priority 11 | due 16:00
+  PKG-104 | D              |   8.0 kg | priority 13 | due 17:00
+
+[2] DYNAMIC-PROGRAMMING PACKING PLAN
+  Selected: 6 parcels | 24.5 kg | priority score 57
+  + PKG-106 -> B (2.0 kg)
+  + PKG-103 -> C (3.0 kg)
+  + PKG-101 -> A (4.0 kg)
+  + PKG-105 -> E (5.0 kg)
+  + PKG-107 -> F (6.0 kg)
+  + PKG-108 -> C (4.5 kg)
+  Deferred: PKG-102, PKG-104
+
+[3] DIJKSTRA + NEAREST-NEIGHBOUR DELIVERY ROUTE
+  DEPOT -> A -> E -> B -> C -> F -> DEPOT
+  DEPOT -> A: 4.00 km | path: DEPOT -> A
+  A -> E: 2.00 km | path: A -> E
+  E -> B: 5.00 km | path: E -> A -> B
+  B -> C: 2.00 km | path: B -> C
+  C -> F: 4.00 km | path: C -> F
+  F -> DEPOT: 8.00 km | path: F -> DEPOT
+  TOTAL APPROXIMATE ROUND TRIP: 25.00 km
+
+[4] COMPONENT RUNTIME
+  sorting_ms            : 0.0154 ms
+  knapsack_dp_ms        : 0.2123 ms
+  route_planning_ms     : 0.0684 ms
+
+Note: knapsack maximizes priority score; route is a nearest-neighbour TSP approximation.
+==================================================================

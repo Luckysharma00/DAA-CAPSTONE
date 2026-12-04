@@ -1,0 +1,15 @@
+CourierIQ_Python_Project/
+├── courier_planner.py
+├── benchmark.py
+├── README.md
+├── REPORT.md
+├── requirements.txt
+├── data/
+│   ├── parcels.csv
+│   └── edges.csv
+├── outputs/
+│   ├── demo_output.txt
+│   ├── benchmark.csv
+│   └── runtime_chart.png
+└── screenshots/
+    └── demo_output.png

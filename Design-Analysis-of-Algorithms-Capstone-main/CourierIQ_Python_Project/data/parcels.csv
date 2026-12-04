@@ -1,0 +1,9 @@
+parcel_id,destination,weight_kg,priority,deadline_hour
+PKG-101,A,4.0,10,12
+PKG-102,B,7.0,15,15
+PKG-103,C,3.0,8,11
+PKG-104,D,8.0,13,17
+PKG-105,E,5.0,9,13
+PKG-106,B,2.0,7,10
+PKG-107,F,6.0,12,14
+PKG-108,C,4.5,11,16
